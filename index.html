@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+      <title>DAG</title>
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="x-apple-disable-message-reformatting" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+      <style>
+         html {
+         overflow-x: hidden !important;
+         }
+      </style>
+      <!--[if (mso)|(mso 16)]>
+      <style type="text/css">
+         a {
+         text-decoration: none;
+         }
+      </style>
+      <![endif]-->
+   </head>
+   <body>
+      <table align="center" border="0" cellpadding="0" cellspacing="0" style="table-layout: fixed" width="700px">
+         <tr>
+            <td align="center" valign="top" bgcolor="#fff" style="background-color: #fff">
+               <table bgcolor="#fff" width="700" border="0" cellpadding="0" cellspacing="0"
+                  style="border-width: 0px;border-spacing:0px; font-family: Helvetica !important;background-color: #fff;">
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 50px 25px 0px 25px; background: #fff">
+                        <table width="650px" cellpadding="0" cellspacing="0" border="0" role="presentation"
+                           style="border-spacing:0">
+                           <tr>
+                              <td width="650px" style="padding: 0">
+                                 <table width="650px" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td style="width: 650px; text-align: center">
+                                          <span
+                                             style="font-size: 14px; letter-spacing: 1px; font-weight: normal; line-height: 28px; color: #000000; font-family: 'PT Serif', serif;">
+                                          VIEW IN BROWSER </span>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td width="650" bgcolor="#000" align="center"
+                                 style="padding: 60px 25px 60px 25px; background: #fff; font-family: 'PT Serif', serif; line-height: 0px; ">
+                                 <img src="https://dagworld.com/media/newsletter/2026/nov/dag-logo.png" alt="logo"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td style="width: 650px; text-align:center">
+                                          <span style="font-size:18px; letter-spacing: 1px; font-weight: bold; line-height: 24px; color: #000000; font-family: 'PT Serif', serif; ">
+                                          EDITION 46 / JANUARY 2027</span>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                   <tr>
+                     <td bgcolor="#fff" style="padding: 50px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation"
+                           style="border-spacing: 0">
+                           <tr>
+                              <td width="650" style="padding: 30px 0px 0px 0px">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td
+                                          style=" width: 120px;text-align: left; padding: 0;font-family: 'PT Serif', serif;">
+                                          <a href="https://dagworld.com/exhibitions.html" target="_blank"
+                                             style="font-size: 13px;text-decoration: none;letter-spacing: 2px;line-height: 24px;color: #000000;">
+                                          EXHIBITIONS
+                                          </a>
+                                       </td>
+                                       <td style="width: 100px; text-align: center; padding: 0;font-family: 'PT Serif', serif;"
+                                          border="0">
+                                          <a href="https://dagworld.com/featured-artists.html" target="_blank"
+                                             style="font-size: 13px; text-decoration: none; letter-spacing: 2px; line-height: 24px; color: #000000;">
+                                          ARTISTS
+                                          </a>
+                                       </td>
+                                       <td
+                                          style="width: 120px; text-align: center;padding: 0;font-family: 'PT Serif', serif;">
+                                          <a href="https://dagworld.com/museums-programme" target="_blank"
+                                             style=" font-size: 13px; text-decoration: none; letter-spacing: 2px; line-height: 24px; color: #000000;">
+                                          <!-- MUSEUMS -->
+                                          OUTREACH
+                                          </a>
+                                       </td>
+                                       <td
+                                          style="width: 130px; text-align: center; padding: 0; font-family: 'PT Serif', serif;">
+                                          <a href="https://dagworld.com/programming" target="_blank"
+                                             style="font-size: 13px;text-decoration: none;letter-spacing: 2px; line-height: 24px; color: #000000;">
+                                          PROGRAMMING
+                                          </a>
+                                       </td>
+                                       <td
+                                          style=" width: 80px;text-align: right;padding: 0;font-family: 'PT Serif', serif;">
+                                          <a href="https://dagworld.com/press" target="_blank"
+                                             style="font-size: 13px;text-decoration: none;letter-spacing: 2px;line-height: 24px;color: #000000;">
+                                          PRESS
+                                          </a>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                <img src="https://dagworld.com/media/newsletter/2027/jan/image1.jpeg" 
+                                    style="max-width: 100%" alt="From the Desk of Ashish Anand, CEO and Managing Director"/>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr> 
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                  <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color:#000;">
+                                       <b>OPENING SOON</b></span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image2.jpg" 
+                                    style="max-width: 100%" alt="The Enduring Presence of Ajanta and Ellora"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">The rock-cut temples of western India</span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;">, especially those at Ajanta and Ellora, rank among the most magnificent works of ancient Indian art and have inspired generations of artists and photographers. Join us during Mumbai Gallery Weekend at #DAGMumbai from 14–17 January 2027 for <b><i>The Enduring Presence of Ajanta and Ellora</i></b>, an exhibition that traces the influence of the caves' sculptures and paintings across the long arc of Indian art history through engravings, photographs and works by modern artists. 
+                                             </span> 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="30" style="height:30px;"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000;padding: 0px;font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/the-enduring-presence-of-ajanta-and-ellora-exhibition.html" target="_blank" style="font-size: 18px;font-family: 'PT Serif', serif;line-height: 16px;color: #000;text-decoration: none;"> Discover more </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                  <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color:#000;">
+                                       <b>INSTITUTIONAL COLLABORATION</b></span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image3.jpg" 
+                                    style="max-width: 100%" alt="Bombay Framed: People, Memory, Metropolis"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">Following its successful showing in Mumbai last year</span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;">, DAG’s critically acclaimed <b><i>Bombay Framed: People, Memory, Metropolis</i></b> now travels to Goa in an institutional partnership with the Department of Tourism, Government of Goa. Drawing on paintings, photographs, prints, archival material and film memorabilia, the exhibition invites viewers to see the city through the many images, stories and memories that have shaped it over centuries. Opening on 11 January 2027 at Aguad Port &amp; Jail Complex. 
+                                             </span> 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="30" style="height:30px;"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000;padding: 0px;font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/bombay-framed-people-memory-metropolis-exhibition-goa.html" target="_blank" style="font-size: 18px;font-family: 'PT Serif', serif;line-height: 16px;color: #000;text-decoration: none;"> Learn more </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                  <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color:#000;">
+                                       <b>IAF COLLATERAL</b></span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image4.jpg" 
+                                    style="max-width: 100%" alt="Image Merchants: Commercial Photography in India, 1850s–1930s"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;"><i>Image Merchants: Commercial Photography in India, 1850s–1930s</i></span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;"> looks beyond colonial documentation to explore photography as a flourishing business in India. With more than 200 photographs and objects—including elaborate albums, cartes-de-visite, postcards and hand-painted portraits—from over 70 Indian and European studios, the exhibition shows how images were made, marketed, circulated and collected. Curated by historian Sudeshna Guha, it opens on 30 January 2027 at Bikaner House, New Delhi. 
+                                             </span> 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="30" style="height:30px;"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000;padding: 0px;font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/image-merchants-commercial-photography-in-india.html" target="_blank" style="font-size: 18px;font-family: 'PT Serif', serif;line-height: 16px;color: #000;text-decoration: none;"> Know more </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td align="center">
+                                 <span
+                                    style="font-size: 20px; line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                      <b>ON VIEW</b>
+                                 </span>
+                              </td>
+                           </tr>
+                        </table>
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style=" width:313px; text-align: left; padding: 0px 5px 0px 7px;"
+                                 valign="middle">
+                                 <table width="313px" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="313px" style="width:313px; text-align: left; padding: 0">
+                                          <img src="https://dagworld.com/media/newsletter/2027/jan/image5-1.gif" style="max-width: 100%" alt="Iconic Masterpieces of Indian Modern Art"/>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="313px" style="width:313px; text-align: left; padding:0">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">ON VIEW UNTIL</span>
+                                          </p>
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 18px;line-height: 21px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">28 January 2027</span>
+                                          </p>
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">DAG, New Delhi</span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/iconic-06.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Plan your visit </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                              <td style=" width:313px; text-align: left; padding: 0px 7px 0px 5px;" valign="middle">
+                                 <table width="313px" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="313px" style="width:313px; text-align: left; padding: 0">
+                                          <!-- image6 : 313x313 --><img src="https://dagworld.com/media/newsletter/2027/jan/image5-2.gif" 
+                                    style="max-width: 100%" alt="Treasures of the Great Snow"/>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="313px" style="width:313px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">ON VIEW UNTIL</span>
+                                          </p>
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span style="font-size: 18px;line-height: 21px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">28 January 2027</span>
+                                          </p>
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">DAG, New Delhi</span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/treasures-of-the-great-snow.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Plan your visit </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <!-- image7 : 350x453 --><img src="https://dagworld.com/media/newsletter/2027/jan/image6.jpg" width="350" style="max-width:350px" alt="Madhvi Parekh"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td align="left">
+                                          <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                          <b>NEWS</b>
+                                          </span>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;">DAG congratulates Madhvi Parekh</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> on being named a recipient of Asia Society's Asia Arts Vanguard Award 2027. Our shared journey began well before her first retrospective in 2017 and has grown steadily since, from her solo debut at Frieze Masters in London to her latest solo exhibition at The Alipore Museum, Kolkata, in 2026. Along the way, <i>Madhvi Parekh: Early Drawings</i> was named Art Book of the Year at the NDTV Masterstroke Art Awards. This recognition marks another milestone in her remarkable career.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                  <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color:#000;">
+                                       <b>IN PICTURES</b></span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image7.jpg" 
+                                    style="max-width: 100%" alt="Anant: A Rare 18th Century Mahabharata Scroll at The India Biennale"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">With more than 5,000 visitors a day</span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;">, <b><i>Anant: A Rare 18th Century Mahabharata Scroll</i></b> receives an overwhelming response at Purana Qila, emerging as one of the highlights of The India Biennale drawing distinguished visitors including Union Culture and Tourism Minister Gajendra Singh Shekhawat, author and philanthropist Sudha Murty, UK Treasury Minister Lucy Rigby among others. On view until 21 March 2027. 
+                                             </span> 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                 <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                 <b>EVENTS &amp; PROGRAMMES</b>
+                                 </span>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60"></td>
+                   </tr>
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image8-1.jpg" width="350" style="max-width:350px" alt="Event"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                                Art historian and SVP, DAG, Giles Tillotson takes us through the diverse ways in which artists and photographers have captured the grandeur and changing character of the Himalayan landscape. Set against Treasures of the Great Snow, the walkthrough explores how the mountains have been observed, imagined and represented across different periods and artistic traditions. Join us on 4 January 2027 at DAG, New Delhi.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/exhibition-walkthrough-treasures-of-the-great-snow-delhi.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Sign up </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="30"></td>
+                   </tr> 
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image8-2.jpg" width="350" style="max-width:350px" alt="Event"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper Lorem ipsum dolor sit amet, cons ectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/talk-devdutt-pattanaik-mahabharata.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Register here </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="30"></td>
+                   </tr> 
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image8-3.jpg" width="350" style="max-width:350px" alt="Event"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">Anthropologist and art historian Christopher Pinney explores how photography changed the way Indians saw themselves and wished to be seen. In the backdrop of upcoming Image Merchants, the talk traces how commercial photography captured a society in transition, and how the simple act of being photographed became an opportunity to express not just who one was, but who one wanted to be. Join us on 1 February 2027 at Bikaner House, New Delhi.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/talk-christopher-pinney-image-merchants-exhibition.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Book now </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                <img src="https://dagworld.com/media/newsletter/2027/jan/image9.jpg" width="350" style="max-width:350px" alt="Chittaprosad 1915–1978: A Retrospective"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td align="left">
+                                          <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                          <b>FROM THE LIBRARY</b>
+                                          </span>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;"><i>Chittaprosad 1915–1978: A Retrospective</i></span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> presents the artist’s life, art and politics across two volumes. While the first follows his artistic evolution, from his documentation of the man-made famine of Bengal to his posters, prints, portraits and work for children, the second features works exhibited in the retrospective, reproducing in full the verso texts that completed his famine reportage.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="mailto:info@dagworld.com"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Order </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                 <span
+                                    style="font-size: 20px; line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                 <b>A MOMENT IN HISTORY</b>
+                                 </span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image10.jpg" 
+                                    style="max-width: 100%" alt="The first Delhi Durbar, 1877"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">150 years ago today</span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;">, on 1 January 1877, Queen Victoria was proclaimed <i>Kaiser-e-Hind</i> (Empress of India) at the first Delhi Durbar. Organised by Viceroy Lord Lytton, pictured here in the robes of the Grand Master of the 'Star of India', the ceremony was a visual announcement of British domination over India. The scale of the Imperial Assemblage is evident in John Edward Saché's panorama of Proclamation Day and a view of the nearly 800-foot-long amphitheatre built to accommodate high officials and ruling chiefs. At its centre stood the elaborately decorated throne pavilion, which the artist Val Prinsep criticised for its 'atrocious taste'.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>  
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="background:#303468; padding:45px 30px 45px 30px" bgcolor="#303468;">
+                                 <table width="590" cellspacing="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td
+                                          style="width:295px; text-align: center; padding: 15px 15px 15px 0px;">
+                                          <a href="https://dagworld.com/straat-in-gwalior-marius-bauer.html" target="_blank">
+                                              <img src="https://dagworld.com/media/newsletter/2027/jan/image11.gif" width="280" style="max-width:280px" alt="(un)Scripted"/>
+                                          </a>
+                                       </td>
+                                       <td style="width:295px; text-align: left; padding: 0px 0px 0px 15px;"
+                                          valign="middle">
+                                          <table width="280" cellpadding="0" cellspacing="0" border="0"
+                                             role="presentation">
+                                             <tr>
+                                                <td align="left">
+                                                   <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color: #fff;">
+                                                   <b>(un)Scripted</b></span>
+                                                </td>
+                                             </tr>
+                                             <tr>
+                                                <td height="15" style="height:15px;"></td>
+                                             </tr>
+                                             <tr>
+                                                <td width="280"
+                                                   style=" width: 280px; text-align: left; padding:0;">
+                                                   <p style="margin-top: 0px; margin-bottom: 0px">
+                                                      <span style=" font-size:19px; line-height:23px; font-weight: bold; margin-bottom: 0px; color: #fff; margin-top: 0px; font-family: 'PT Serif', serif;">Where many Orientalists sought topographical accuracy</span><span style=" font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #fff; margin-top:0px; font-family: 'PT Serif', serif;">, Marius Bauer gave himself more licence, blending memories of his travels with fantasy born partly out of what he called ‘postdreaming’ about the East. In this film, Dr Giles Tillotson, SVP, DAG, takes a closer look at the ambiguous setting of <i>Straat in Gwalior (A Street in Gwalior),</i> painted in 1927, and what makes it an unusual example of Bauer’s work.
+                                                      </span>
+                                                   </p>
+                                                </td>
+                                             </tr>
+                                             <tr>
+                                                <td height="15px" style="height: 15px; padding: 0px"></td>
+                                             </tr>
+                                             <tr>
+                                                <td style="padding: 0px 0px 0px 0px">
+                                                   <table class="content"
+                                                      style=" border-spacing: 0; text-align: center;"
+                                                      role="presentation" align="left">
+                                                      <tr>
+                                                         <td
+                                                            style="border-bottom: solid 1px #fff;padding: 0px; font-family: 'PT Serif', serif;">
+                                                            <a href="https://dagworld.com/straat-in-gwalior-marius-bauer.html" target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #fff; text-decoration:none;"> Watch
+                                                            </a>
+                                                         </td>
+                                                      </tr>
+                                                   </table>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                  <span style="font-size: 20px; line-height: 21px; margin-bottom: 0px; margin-top: 0px; font-family: 'PT Serif', serif; color:#000;">
+                                       <b>ART IN FOCUS</b></span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image12-1.jpg" 
+                                    style="max-width: 100%" alt="Sarpa-Satra"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30"></td>
+                           </tr>
+                           <tr>
+                              <td width="650" style="padding: 0">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td width="650" style="padding: 0px 20px; text-align: center">
+                                          <p style="margin-top: 0px;margin-bottom: 0px;text-align: center;">
+                                             <span
+                                                style="font-size: 19px;line-height: 23px;font-weight: bold;margin-bottom: 0px;color: #000; margin-top: 0px;font-family: 'PT Serif', serif;">Set in colonial Bengal</span><span style="font-size: 18px; line-height: 21px; margin-bottom: 0px; color: #000; margin-top: 0px; font-family: 'PT Serif', serif;"> rather than a mythological landscape, <i>Sarpa-Satra</i> retells a pivotal episode from the Mahabharata of King Janamejaya's sacrifice to destroy all snakes, brought to a halt by the young Brahmin Astika. A stucco-topped gateway, a mansion with louvered windows and figures in nineteenth-century attire place the epic in the viewer's own world. Commissioned in the costly medium of oil, the work was a status symbol for a wealthy patron but above all, an image for devotional worship. 
+                                             </span> 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="30" style="height:30px;"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000;padding: 0px;font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/story-page/?id=10010" target="_blank" style="font-size: 18px;font-family: 'PT Serif', serif;line-height: 16px;color: #000;text-decoration: none;"> Explore </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60"></td>
+                   </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image12-2.gif" width="350" style="max-width:350px" alt="Laxman Pai"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td align="left">
+                                          <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                          <b>ARTIST IN FOCUS</b>
+                                          </span>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;">Laxman Pai brought alive the lush landscape</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> and vibrant life of his native Goa in canvases full of vigour and a richness of colour. His paintings gave expression to life's experiences, free of any commentary or moralistic narrative. An intensely independent artist who called himself his own guru, Pai combined the stylisation of Indian folk art with the simplified, angular forms of modernism, establishing a singular voice in Indian modern art.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/laxmanpai.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Know your artist </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                   <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                        <b>IN THE PRESS</b>
+                                    </span>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60"></td>
+                   </tr>
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image13-1.png" width="350" style="max-width:350px" alt="BBC News"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;"><i>BBC News</i></span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> examines DAG’s 72-metre illustrated Mahabharata scroll at The India Biennale, looking beyond its scale to consider its craftsmanship and what it reveals about the exchange of artistic knowledge and traditions across late eighteenth-century northern India.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://www.bbc.com/news/articles/cmkgk9901074o"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Read </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="30"></td>
+                   </tr> 
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image13-2.PNG" width="350" style="max-width:350px" alt="The Hindu"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;">In its coverage of the Bengal Biennale</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">, <i>The Hindu</i> highlights the continued relevance of Bengal’s modernists through DAG’s four solo exhibitions, drawing particular attention to the extensive presentation of Chittaprosad’s work on the Bengal Famine and Bikash Bhattacharjee’s not widely exhibited paintings.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece/amp/"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Read </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="30"></td>
+                   </tr> 
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image13-3.jpg" width="350" style="max-width:350px" alt="India Today"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;"><i>India Today</i> explores the visual and historical significance</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> of the works presented in DAG’s <b><i>Treasures of the Great Snow</i></b>, considering the wider interests and motivations that have shaped artistic representations of the Himalaya.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://www.indiatoday.in/magazine/leisure/story/20261228-a-mountain-affair-treasures-of-the-great-snow-dag-janpath-3064296-2026-12-18"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Read </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 0px 0px 0px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td align="center">
+                                 <span style="font-size: 20px; line-height: 21px;margin-bottom:0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                 <b>JOURNAL</b>
+                                 </span>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60"></td>
+                   </tr>
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image14-1.jpg" width="350" style="max-width:350px" alt="M.V. Dhurandhar"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;">Continuing our series on objects from the DAG archives</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">, read about a 1933 sketchbook sheet by M.V. Dhurandhar, inscribed 'Profane Love' and 'Sacred Love', alongside his portraits of women and mythological scenes, to examine how a woman's desire is sorted into virtue and vice.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/the-profane-and-the-sacred-through-the-art-of-m-v-dhurandhar.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Read </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="30"></td>
+                   </tr> 
+                    <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td style="width: 350px;text-align: left;padding: 0px 15px 0px 0px;">
+                                 <img src="https://dagworld.com/media/newsletter/2027/jan/image14-2.jpg" width="350" style="max-width:350px" alt="Partha Pratim Deb"/>
+                              </td>
+                              <td style=" width: 270px; text-align: left; padding: 0px 0px 0px 15px;"
+                                 valign="middle">
+                                 <table width="270" cellpadding="0" cellspacing="0" border="0"
+                                    role="presentation">
+                                    <tr>
+                                       <td height="15"></td>
+                                    </tr>
+                                    <tr>
+                                       <td width="270px" style="width: 270px; text-align: left; padding: 0">
+                                          <p style="margin-top: 0px; margin-bottom: 0px">
+                                             <span style="font-size: 19px;line-height: 23px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif; font-weight:bold;">Read about the formation of a distinct culture</span><span style="font-size: 18px;line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;"> of music and protest in Kolkata during the 1970s, through Partha Pratim Deb’s campus series and Moheener Ghoraguli’s music, which reflected student radicalism and countercultural dissent, drawing from the recently concluded edition of <b>The City as a Museum</b>, Kolkata.
+                                             </span>
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td height="15px" style="height: 15px; padding: 0px"></td>
+                                    </tr>
+                                    <tr>
+                                       <td style="padding: 0px 0px 0px 0px">
+                                          <table class="content" style="border-spacing: 0; text-align: center"
+                                             role="presentation" align="left">
+                                             <tr>
+                                                <td style="border-bottom: solid 1px #000; padding: 0px; font-family: 'PT Serif', serif;">
+                                                   <a href="https://dagworld.com/the-city-sings-back-art-and-the-music-of-protest.html"
+                                                      target="_blank" style="font-size: 18px; font-family: 'PT Serif', serif; line-height: 16px; color: #000; text-decoration:none;"> Read </a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td align="center">
+                                 <span
+                                    style="font-size: 20px; line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                      <b>CLOSING SOON</b>
+                                 </span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <a href="https://dagworld.com/freedom-to-form.html" target="_blank">
+                                <img src="https://dagworld.com/media/newsletter/2027/jan/image15.jpg" 
+                                    style="max-width: 100%" alt="Freedom to Form: Baroda Modern - On view until 9 January 2027, DAG, Mumbai"/>
+                                 </a>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr> 
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td width="650" style="padding: 0px 25px">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                           <tr>
+                              <td height="1" bgcolor="#939393;" style="width: 650px; height: 1px; background: #939393"></td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr>
+                  <tr>
+                     <td bgcolor="#fff" style="padding: 0px 25px 0px 25px; background: #fff">
+                        <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                           <tr>
+                              <td align="center">
+                                 <span
+                                    style="font-size: 20px; line-height: 21px;margin-bottom: 0px;color: #000;margin-top: 0px;font-family: 'PT Serif', serif;">
+                                      <b>COMING SOON</b>
+                                 </span>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="30" style="height:30px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                <img src="https://dagworld.com/media/newsletter/2027/jan/image16-1.jpg" 
+                                    style="max-width: 100%" alt="Coming Soon"/>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td height="24" style="height:24px;"></td>
+                           </tr>
+                           <tr>
+                              <td style="width: 650px; text-align: center; padding: 0" align="center">
+                                 <table width="650" cellpadding="0" cellspacing="0" border="0" role="presentation" align="center">
+                                    <tr>
+                                       <td style=" width:313px; text-align: left; padding: 0px 5px 0px 7px;" valign="left">
+                                          <img src="https://dagworld.com/media/newsletter/2027/jan/image16-2.jpg" style="max-width:100%" alt="Coming Soon"/>
+                                       </td>
+                                       <td style=" width:313px; text-align: left; padding: 0px 7px 0px 5px;" valign="right">
+                                          <img src="https://dagworld.com/media/newsletter/2027/jan/image16-2.jpg" style="max-width:100%" alt="Coming Soon"/>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr> 
+                  <tr>
+                     <td height="60" style="height: 60px"></td>
+                  </tr> 
+                  <tr>
+                     <td style="padding: 30px 0px; background-color:#af9969;">
+                        <table width="600" style="border-spacing: 0; max-width: 600px" cellpadding="0"
+                           cellspacing="0" role="presentation" align="center">
+                           <tr>
+                              <td style="padding: 0">
+                                 <table width="100%" style="border-spacing: 0" role="presentation" align="center">
+                                    <tr>
+                                       <td class="padding" style="padding: 0px 50px">
+                                          <table width="500"
+                                             style="border-spacing: 0; text-align: center; max-width: 500px;"
+                                             role="presentation" align="center">
+                                             <tr>
+                                                <td width="30">
+                                                   <a href="https://www.facebook.com/DAGworld"
+                                                      target="_blank" style="text-decoration: none">
+                                                   <img src="https://dagworld.com/media/newsletter/2026/nov/facebook.png"
+                                                      alt="Facebook" title="Facebook" width="13"
+                                                      border="0" />
+                                                   </a>
+                                                </td>
+                                                <td width="30">
+                                                   <a href="https://www.instagram.com/dag.world/"
+                                                      target="_blank" style="text-decoration: none"><img
+                                                      src="https://dagworld.com/media/newsletter/2026/nov/instagram.png"
+                                                      alt="Instagram" width="22" title="Instagram"
+                                                      border="0" />
+                                                   </a>
+                                                </td>
+                                                <td width="30">
+                                                   <a href="https://dagworld.com/" target="_blank"
+                                                      style="text-decoration: none"><img
+                                                      src="https://dagworld.com/media/newsletter/2026/nov/web.png"
+                                                      alt="Web" title="Web" width="22"
+                                                      border="0" /></a>
+                                                </td>
+                                                <td width="30">
+                                                   <a href="https://twitter.com/DAGworld" target="_blank"
+                                                      style="text-decoration: none"><img
+                                                      src="https://dagworld.com/media/newsletter/2026/nov/twitter.png"
+                                                      alt="twitter" title="Twitter" width="21"
+                                                      border="0" /></a>
+                                                </td>
+                                                <td width="30">
+                                                   <a href="https://www.youtube.com/channel/UCb10Ka2bTEc_S3-pflntm2w"
+                                                      target="_blank" style="text-decoration: none"><img
+                                                      src="https://dagworld.com/media/newsletter/2026/nov/youtube.png"
+                                                      alt="Youtube" title="Youtube" width="21"
+                                                      border="0" /></a>
+                                                </td>
+                                             </tr>
+                                          </table>
+                                       </td>
+                                    </tr>
+                                 </table>
+                              </td>
+                           </tr>
+                           <tr>
+                              <td style=" padding: 30px 10px 0px 10px; color: #ffffff;text-align: center;font-size: 14px;" align="center">
+                                 <a href="https://dagworld.com/" target="_blank" style="letter-spacing: 2px;  color: #fff; font-size: 14px;text-decoration:none;">WWW.DAGWORLD.COM</a>
+                                 <p style=" line-height: 24px; padding: 0px 0 0px 0; color: #fff; font-size: 10px; letter-spacing: 0.5px;">
+                                    <b>NEW DELHI</b> &nbsp;|&nbsp;
+                                    <b>MUMBAI</b> &nbsp;|&nbsp; <b>NEW YORK</b>
+                                 </p>
+                              </td>
+                           </tr>
+                        </table>
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+      </table>
+   </body>
+</html>
+   
